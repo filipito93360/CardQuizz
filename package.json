@@ -1,0 +1,20 @@
+{
+  "name": "cardquizz",
+  "version": "1.0.0",
+  "description": "Codage d'un jeu de cartes pour faire un quizz sur REACT.JS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/filipito93360/CardQuizz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/filipito93360/CardQuizz/issues"
+  },
+  "homepage": "https://github.com/filipito93360/CardQuizz#readme"
+}
